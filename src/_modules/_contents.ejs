@@ -1,0 +1,37 @@
+
+<%- include('./_top/_op.ejs') %>
+<div class="wrapper">
+    <div class="left-wrap pc">
+        <%- include('./_contents/_left.ejs') %>
+    </div>
+    <div class="inner">
+        <main class="main">
+            <%- include('./_top/_top.ejs') %>
+            <%- include('./_top/_lead.ejs') %>
+            <%- include('./_top/_countdown.ejs') %>
+            <%- include('./_top/_information.ejs') %>
+            <%- include('./_contents/_index.ejs') %>
+            <section class="story" id="sec_1">
+                <%- include('./_story/_story1.ejs') %>
+                <%- include('./_story/_story2.ejs') %>
+                <%- include('./_story/_story3.ejs') %>
+            </section>
+            <section class="lineup" id="sec_2">
+                <%- include('./_lineup/_lineup.ejs') %>
+            </section>
+            <section class="about" id="sec_3">
+                <%- include('./_contents/_about.ejs') %>
+            </section>
+            
+        </main>
+        <footer class="footer">
+            <%- include('./_contents/_footer.ejs') %>
+        </footer>
+    </div>
+    <div class="right-wrap pc">
+        <%- include('./_contents/_right.ejs') %>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="<%= rootURL %>/assets/js/index.js"></script>

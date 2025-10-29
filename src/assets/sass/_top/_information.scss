@@ -1,0 +1,146 @@
+@use '../_reset';
+@use '../_mixin' as *;
+@use '../_common' as c;
+
+$in: 335;
+
+.information{
+    position: relative;
+    width: spCalc(335);
+    background: #F7E9B9;
+    border-radius: 50px;
+    margin: 0 auto{
+        top: spCalc(60);
+    };
+    .for_customer{
+        position: absolute;
+        width: 100%;
+        text-align: center;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: spFont(20);
+        line-height: 1;
+        margin-top: info(-10);
+    }
+    @include pc{
+        .for_customer{
+            font-size: min(pcFont(23.5),23.5px);
+            margin-top: info(-6);
+        }
+    }
+
+}
+
+.info_heading{
+    font-size: spFont(13);
+    line-height: 1;
+    text-align: center;
+    border-bottom: dotted 2px c.$main;
+    width: fit-content;
+    margin: 0 auto;
+    
+    &.info_heading1{
+        padding-top: info(40);
+    }
+    &.info_heading2{
+        padding-top: info(30);
+    }
+    @include pc{
+        font-size: pcFont(15);
+    }
+}
+
+.saledate{
+    width: info(239);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    vertical-align: middle;
+    justify-content: left;
+    gap: 10px;
+    white-space: nowrap;
+    span{
+        font-size: spFont(12);
+        line-height: 1;
+        display: block;
+        width: calc(62 / 239) * 100%;
+        border: solid 1px c.$main;
+        border-radius: 15px;
+        text-align: center;
+        padding: calc(6/ 239) * 100%;
+        
+    }
+    p{
+        font-size: spFont(16.3);
+        line-height: 1;
+    }
+    @include pc{
+        span{
+            border-radius: 30px;
+            font-size: min(pcFont(15),15px);
+        }
+        p{
+            font-size: min(pcFont(18.85),18.85px);
+
+        }
+    }
+}
+
+.site_saledate{
+    margin-top: info(17);
+}
+.store_saledate{
+    margin-top: info(10);
+}
+
+.attention{
+    width: info(239);
+    margin: info(17) auto 0;
+    font-size: spFont(12);
+    line-height: 1.4;
+    @include pc{
+        font-size: min(pcFont(14),16px);
+    }
+
+}
+
+.underline{
+    display: block;
+    background: #FAF8F2;
+    width: info(255);
+    height: 1.5px;
+    margin: info(30) auto 0;
+}
+
+.itempage_attention{
+    width: info(255);
+    margin: info(14) auto 0;
+    font-size: spFont(13);
+    line-height: 1.6;
+    text-align: center;
+    @include pc{
+        font-size: pcFont(15);
+    }
+}
+.itempage_date{
+    margin: info(14) auto 0;
+    font-size: spFont(16);
+    line-height: 1.6;
+    text-align: center;
+    white-space: nowrap;
+    @include pc{
+        font-size: pcFont(18.85);
+    }
+}
+
+.itempage_info{
+    width: info(255);
+    margin: info(14) auto 0;
+    font-size: spFont(12);
+    line-height: 1.6;
+    padding-bottom: info(40);
+    @include pc{
+        font-size: pcFont(13.92);
+    }
+}

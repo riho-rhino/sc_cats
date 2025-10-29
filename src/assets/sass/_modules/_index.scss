@@ -1,0 +1,66 @@
+@use '../_reset';
+@use '../_mixin' as *;
+@use '../_common' as c;
+
+
+.index{
+    margin-top: spCalc(119);
+    ul{
+        width: spCalc(341);
+        margin: spCalc(20) auto 0;
+        display: flex;
+        flex-wrap: nowrap;
+        vertical-align: middle;
+        align-items: center;
+        justify-content: space-between;
+        li{
+            position: relative;
+            width: calc(103 / 341) * 100%;
+            a{
+                color: #473729;
+            }
+            .index_kazari{
+                position: absolute;
+                top: 0;
+                right: 0;
+            }
+            .index_sec{
+                text-align: center;
+                font-size: spFont(19);
+                line-height: 1;
+                margin-top: calc(8 / 103) * 100%;
+            }
+        }
+    }
+
+    .index_1{
+        padding-top: calc(11 / 341) * 100%;
+        .index_kazari{
+            width: calc(69.84 / 103) * 100%;
+        }
+    }
+    .index_2{
+        padding-top: calc(9 / 341) * 100%;
+        margin-top: calc(27 / 341) * 100%;
+        .index_kazari{
+            width: calc(55.89 / 103) * 100%;
+        }
+    }
+    .index_3{
+        padding-top: calc(7 / 341) * 100%;
+        .index_kazari{
+            width: calc(107.09 / 103) * 100%;
+            margin-right: -5%;
+        }
+    }
+    @include pc{
+        ul{
+            li{
+                .index_sec{
+                    font-size: pcFont(22);
+                }
+            }
+
+        }
+    }
+}

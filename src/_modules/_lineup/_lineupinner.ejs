@@ -1,0 +1,22 @@
+<% lineupList.forEach((item) => { %>
+    <li class="lineup_info" id="lineup<%- item.id %>">
+        <a href="<%- item.link %>" target="_blank">
+            <div class="lineup_ph">
+                <img src="<%= rootURL %>/assets/img/lineup/<%- item.lineupPhoto %>.png" alt="">
+            </div>
+            <p class="pickup_name">
+                <%- item.name %>
+            </p>
+            <div class="buywrap">
+                <p class="price">
+                    ¥<%- item.price %>
+                </p>
+                <span class="lineup_buy">
+                    <img src="<%= rootURL %>/assets/img/lineup/buy.png" alt="">
+                </span>
+            </div>
+        </a>
+    </li>
+<% }) %>
+
+

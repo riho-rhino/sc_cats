@@ -1,0 +1,23 @@
+@use '../_reset';
+@use '../_mixin' as *;
+@use '../_common' as c;
+
+
+.lead{
+    margin-top: spCalc(42);
+    text-align: center;
+    line-height: 2.4em;
+    font-size: spFont(13);
+    text-align: center;
+    @include pc{
+        font-size: min(pcFont(15),15px);
+    }
+}
+
+.lead_cats{
+    width: spCalc(296.34);
+    margin: 0 auto{
+        top: spCalc(18);
+        left: spCalc(32);
+    };
+}

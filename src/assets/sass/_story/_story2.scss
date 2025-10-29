@@ -1,0 +1,214 @@
+@use '../_reset';
+@use '../_mixin' as *;
+@use '../_common' as c;
+
+
+.story_2{
+    margin-top: spCalc(85);
+    padding-top: spCalc(95);
+    position: relative;
+    .storyttxt{
+        position: absolute;
+        
+    }
+    .storyttxt2-1{
+        width: spCalc(218.78);
+        left: 0;
+        top: 0;
+        margin: 0{
+            top: spCalc(29);
+            left: spCalc(35)
+        };
+    }
+    .stat_1{
+        left: 0;
+        top: 0;
+        width: spCalc(25);
+        margin: 0{
+            left: spCalc(30)
+        };
+    }
+    .stat_2{
+        left: 0;
+        top: 0;
+        width: spCalc(34.82);
+        margin: 0{
+            top: spCalc(120);
+            left: spCalc(169)
+        };
+    }
+    .stat_3{
+        right: 0;
+        top: 0;
+        width: spCalc(28);
+        margin: 0{
+            top: spCalc(50);
+            right: spCalc(57)
+        };
+    }
+}
+
+.story2_sentence{
+    margin: 0{
+        top: spCalc(30);
+        left: spCalc(40);
+    };
+}
+
+.story2_1{
+    margin-top: spCalc(-11);
+    position: relative;
+    .story_ph{
+        width: spCalc(207);
+        margin: 0 spCalc(5) 0 auto; 
+    }
+    button{
+        margin: 0{
+            right: spCalc(85);
+            bottom: spCalc(23)
+        };
+    }
+    .cat2_1{
+        position: absolute;
+        width: spCalc(130);
+        top: 0;
+        left: 0;
+        margin: 0{
+            top: spCalc(46);
+            left: spCalc(15)
+        };
+    }
+    .storyttxt2-2{
+        position: absolute;
+        width: spCalc(67);
+        line-height: 0;
+        height: fit-content;
+        bottom: 0;
+        left: 0;
+        margin: 0{
+            bottom: spCalc(55);
+            left: spCalc(65);
+        };
+    }
+    .storyttxt2-3{
+        position: absolute;
+        width: spCalc(89);
+        line-height: 0;
+        height: fit-content;
+        bottom: 0;
+        left: 0;
+        margin: 0{
+            bottom: spCalc(30);
+            left: spCalc(100);
+        };
+
+    }
+}
+
+
+.story2_2{
+    position: relative;
+    width: spCalc(334.7);
+    margin: 0 auto{
+        top: spCalc(29);
+        right: 0
+    };
+    button{
+        right: unset;
+        left: 0;
+        margin-left: 10px;
+    }
+}
+.story2_3{
+    .story_ph{
+        width: spCalc(240);
+        margin: 0 auto{
+            top: spCalc(10);
+            left: 0;
+        };
+    }
+    .cat2_2{
+        position: absolute;
+        width: spCalc(66);
+        bottom: 0;
+        right: 0;
+        margin: 0{
+            bottom: spCalc(-11);
+            right: spCalc(37);
+        };
+    }
+}
+
+.story2_4{
+   margin-top: spCalc(60); 
+    .story_ph{
+        width: spCalc(254.78);
+        margin: 0 auto;
+    }
+    .cat2_3{
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: spCalc(39);
+    }
+    .cat2_3_left{
+        left: 0;
+    }
+    .cat2_3_right{
+        right: 0;
+    }
+}
+
+.story2_5{
+    margin-top: spCalc(60);
+    .story_ph{
+        width: spCalc(281);
+    }
+    .cat2_4{
+        width: spCalc(95);
+        position: absolute;
+        top: 0;
+        right: 0;
+        line-height: 0;
+        margin: 0{
+            top: spCalc(155);
+            right: spCalc(11.5);
+        };
+    }
+    .storyttxt2-4{
+        width: spCalc(178.38);
+        position: absolute;
+        top: 0;
+        right: 0;
+        margin: 0{
+            top: spCalc(18);
+            right: spCalc(38.5);
+        };
+
+    }
+}
+
+.story2_6{
+    margin-top: spCalc(-162);
+    width: 100%;
+    .story_ph{
+        width: spCalc(187);
+        margin: 0 0 0 auto;
+
+    }
+    .cat2_5{
+        line-height: 0;
+        width: spCalc(77);
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        margin: 0{
+            bottom: spCalc(46.5);
+        };
+    }
+    button{
+        right: unset;
+        left: 0;
+        margin-left: 10px;
+    }
+}

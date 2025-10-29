@@ -1,0 +1,142 @@
+@use '../_reset';
+@use '../_mixin' as *;
+@use '../_common' as c;
+
+
+.top {
+  text-align: center;
+
+}
+
+.top_wrap{
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  h2 {
+    font-size: spFont(28.32);
+    line-height: 1;
+    margin-top: spCalc(28);
+  }
+
+  .with {
+    font-size: spFont(28.32);
+    line-height: 1;
+    margin-top: spCalc(10);
+  }
+
+  .ttl {
+    width: spCalc(320);
+    margin: 0 auto;
+    line-height: 0;
+    margin-top: spCalc(12);
+  }
+  @include pc{
+    h2 {
+      font-size: min(pcFont(32),32px);
+    }
+  
+    .with {
+      font-size: min(pcFont(26),26px);
+    }
+  
+  }
+  .ttl_cat{
+    position: absolute;
+    line-height: 0;
+    top: 0;
+  }
+  .ttl_cat1{
+    left: 0;
+    margin: 0{
+      top: spCalc(23.66);
+      left: spCalc(-26);
+    };
+    width: spCalc(78);
+  }
+  .ttl_cat2{
+    right: 0;
+    margin: 0{
+      top: spCalc(18);
+      right: spCalc(-25);
+    };
+    width: spCalc(65.39);
+  }
+}
+
+.topph_wrap{
+  position: relative;
+  width: 100%;
+  margin: spCalc(17) auto 0;
+  padding-top: spCalc(38);
+  .topph{
+    width: spCalc(335);
+    margin: 0 auto;
+    line-height: 0;
+    position: relative;
+    z-index: 20;
+
+  } 
+  .top_cat{
+    line-height: 0;
+    position: absolute;
+    z-index: 10;
+  }
+}
+
+.top_cat1{
+  top: 0;
+  left: 0;
+  width: spCalc(50);
+  margin: 0{
+    left: spCalc(54);
+    top: spCalc(5)
+  };
+}
+.top_cat2{
+  top: 0;
+  left: 0;
+  width: spCalc(50);
+  margin: 0{
+    left: spCalc(99);
+    top: spCalc(13);
+  };
+}
+.top_cat3{
+  top: 0;
+  right: 0;
+  width: spCalc(78);
+  margin: 0{
+    right: spCalc(132);
+    
+  };
+}
+.top_cat4{
+  top: 0;
+  right: 0;
+  width: spCalc(49);
+  margin: 0{
+    right: spCalc(69);
+    top: spCalc(10);
+  };
+}
+
+.top_cat5{
+  left: 0;
+  bottom: 0;
+  z-index: 30!important;
+  width: spCalc(66);
+  margin: 0{
+    left: spCalc(17);
+    bottom: spCalc(-75);
+  };
+}
+.top_cat6{
+  right: 0;
+  bottom: 0;
+  width: spCalc(84);
+  z-index: 30!important;
+  margin: 0{
+    right: spCalc(20);
+    bottom: spCalc(-9);
+  };
+}

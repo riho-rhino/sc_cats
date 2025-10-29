@@ -1,0 +1,19 @@
+@use './_reset';
+@use './_mixin' as *;
+@use './_common' as c;
+
+
+.sec_ttl{
+    font-size: spFont(31.7);
+    line-height: 1;
+    border-bottom: dotted 2.5px #AF753F;
+    padding: 0 spCalc(5);
+    width: fit-content;
+    margin: 0 auto;
+    font-family: century-gothic-std, sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    @include pc{
+        font-size: pcFont(36.82);
+    }
+}
